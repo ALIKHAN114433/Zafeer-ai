@@ -1,0 +1,8 @@
+{
+  "name": "Zafeer AI",
+  "description": "A premium AI workspace for intelligent chat, image generation, and voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

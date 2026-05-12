@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-800 antialiased overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .markdown-body {
+    @apply text-slate-800 leading-relaxed max-w-none;
+    
+    p { @apply mb-4 last:mb-0; }
+    h1, h2, h3 { @apply text-black font-semibold mb-3 mt-5 first:mt-0; }
+    ul, ol { @apply mb-4 pl-6 list-disc; }
+    code { @apply px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-800 font-mono text-sm; }
+    pre { @apply p-4 rounded-xl bg-slate-50 my-4 overflow-x-auto border border-slate-200; }
+    pre code { @apply bg-transparent p-0; }
+    blockquote { @apply border-l-4 border-slate-300 pl-4 italic text-slate-600; }
+    a { @apply text-blue-600 underline; }
+  }
+}
